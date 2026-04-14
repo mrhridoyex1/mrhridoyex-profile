@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4c5b0c5c0c.js"></script>
+
+<style>
+:root{
+  --bg:#0b1220;
+  --text:#fff;
+  --card:#ffffff10;
+}
+
+.light{
+  --bg:#f5f5f5;
+  --text:#111;
+  --card:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter', sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:0.4s;
+}
+
+/* toggle */
+.toggle{
+  position:fixed;
+  top:20px;
+  right:20px;
+  padding:10px 15px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:linear-gradient(45deg,#4f46e5,#ec4899);
+  color:#fff;
+}
+
+/* container */
+.container{
+  max-width:1200px;
+  margin:80px auto;
+  padding:20px;
+}
+
+/* card */
+.card{
+  border-radius:20px;
+  overflow:hidden;
+  background:var(--card);
+  backdrop-filter:blur(20px);
+  box-shadow:0 0 40px rgba(0,0,0,0.5);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:scale(1.02);
+}
+
+/* cover */
+.cover{
+  height:420px;
+  background:url("https://raw.githubusercontent.com/mrhridoyex1/Profile/main/492103886_1759601034616649_406374186416210898_n.jpg");
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+/* profile */
+.profile{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  border:5px solid var(--bg);
+  object-fit:cover;
+  position:absolute;
+  bottom:-70px;
+  left:40px;
+}
+
+/* content */
+.content{
+  padding:90px 40px 40px;
+}
+
+/* typing animation */
+#typing::after{
+  content:"|";
+  animation:blink 1s infinite;
+}
+
+@keyframes blink{
+  50%{opacity:0;}
+}
+
+.name h1{
+  font-size:32px;
+}
+
+.name p{
+  opacity:0.7;
+}
+
+/* info */
+.info{
+  margin-top:25px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+
+.box{
+  background:rgba(255,255,255,0.08);
+  padding:15px;
+  border-radius:12px;
+}
+
+/* social */
+.social{
+  margin-top:25px;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.social a{
+  text-decoration:none;
+  color:#fff;
+  padding:10px 18px;
+  border-radius:10px;
+  background:linear-gradient(45deg,#4f46e5,#ec4899);
+}
+
+/* button */
+.btn{
+  margin-top:20px;
+  display:inline-block;
+  padding:12px 20px;
+  border-radius:10px;
+  background:linear-gradient(45deg,#06b6d4,#3b82f6);
+  color:#fff;
+  text-decoration:none;
+}
+
+/* skills */
+.skills{
+  margin-top:50px;
+}
+
+.skill{
+  margin:15px 0;
+}
+
+.bar{
+  height:10px;
+  background:#222;
+  border-radius:10px;
+}
+
+.fill{
+  height:10px;
+  border-radius:10px;
+  background:linear-gradient(45deg,#4f46e5,#ec4899);
+}
+
+/* visitor */
+.visitor{
+  margin-top:30px;
+  text-align:center;
+  opacity:0.7;
+}
+
+/* responsive */
+@media(max-width:600px){
+  .info{
+    grid-template-columns:1fr;
+  }
+
+  .profile{
+    left:50%;
+    transform:translateX(-50%);
+  }
+
+  .content{
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<button class="toggle" onclick="toggleMode()">🌙 Mode</button>
+
+<div class="container">
+  <div class="card">
+
+    <div class="cover">
+      <img class="profile" src="https://raw.githubusercontent.com/mrhridoyex1/Profile/main/646497064_2006659106577506_6909578186060495875_n.jpg">
+    </div>
+
+    <div class="content">
+      <div class="name">
+        <h1 id="typing"></h1>
+        <p>Web Developer • Student • Creator</p>
+      </div>
+
+      <div class="info">
+        <div class="box">📧 Email: md.hridoymia404@gmail.com</div>
+        <div class="box">📍 Location: Sirajganj, Bangladesh</div>
+        <div class="box">📱 Phone: +8801768787067</div>
+        <div class="box">💼 Status: Creating Opportunities</div>
+      </div>
+
+      <div class="social">
+        <a href="https://www.facebook.com/md.hridoymia09" target="_blank">
+          <i class="fab fa-facebook"></i> Facebook
+        </a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="https://github.com/mrhridoyex1" target="_blank">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
+
+      <a href="#" class="btn">⬇ Download CV</a>
+
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill">
+      HTML
+      <div class="bar"><div class="fill" style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+      CSS
+      <div class="bar"><div class="fill" style="width:80%"></div></div>
+    </div>
+
+    <div class="skill">
+      JavaScript
+      <div class="bar"><div class="fill" style="width:70%"></div></div>
+    </div>
+  </div>
+
+  <!-- VISITOR -->
+  <div class="visitor">
+    👁 Visitors: <span id="view">0</span>
+  </div>
+
+</div>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("light");
+}
+
+/* typing effect */
+let text = "Hi, I am HRIDOY 👋";
+let i = 0;
+
+function typing(){
+  if(i < text.length){
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing, 80);
+  }
+}
+typing();
+
+/* visitor counter */
+let count = localStorage.getItem("views") || 0;
+count++;
+localStorage.setItem("views", count);
+document.getElementById("view").innerText = count;
+</script>
+
+</body>
+</html>
